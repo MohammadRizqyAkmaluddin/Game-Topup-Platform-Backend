@@ -11,12 +11,12 @@ return new class extends Migration
      */
     public function up(): void
     {
-        Schema::create('toptup_selections', function(Blueprint $table){
+        Schema::create('topup_selections', function(Blueprint $table){
             $table->id();
             $table->foreignId('game_id')->constrained()->cascadeOnDelete();
+            $table->foreignId('item_type_id')->constrained()->cascadeOnDelete();
             $table->integer('price');
             $table->integer('quantity')->nullable();
-            $table->string('custom')->nullable();
             $table->engine = 'InnoDB';
         });
     }

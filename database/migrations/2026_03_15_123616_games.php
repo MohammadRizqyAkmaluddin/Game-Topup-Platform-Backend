@@ -14,7 +14,6 @@ return new class extends Migration
         Schema::create('games', function(Blueprint $table) {
             $table->id();
             $table->string('name');
-            $table->string('currency_type');
             $table->string('image');
             $table->engine = 'InnoDB';
         });
